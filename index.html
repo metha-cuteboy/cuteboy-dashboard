@@ -599,6 +599,50 @@ a.gsrow:hover{background:var(--soft);color:inherit}
 @media (max-width:1100px){.prow2{grid-template-columns:44px minmax(0,1fr) 150px 140px minmax(170px,1fr)}.prow2>:nth-child(5){display:none}}
 @media (max-width:860px){.prow2{grid-template-columns:44px minmax(0,1fr);padding:10px 16px}.prow2.hd{display:none}.prow2>:nth-child(n+3){grid-column:2}.prow2>:nth-child(5){display:block;text-align:left}
   .prdet{padding:6px 16px 14px}.prgrid{grid-template-columns:minmax(0,1fr)}.prf{padding:0 16px 12px}}
+/* ---------- Campaign ROI ---------- */
+.crcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.crcard{display:flex;flex-direction:column;gap:12px;color:inherit;text-decoration:none;transition:border-color .15s,box-shadow .15s}
+.crcard:hover{border-color:var(--accent);box-shadow:0 2px 10px rgba(22,22,29,.06)}
+.crcard.crnone{border-style:dashed}
+.crch{display:flex;gap:12px;align-items:center}.crch img,.crph{width:52px;height:52px;border-radius:10px;object-fit:cover;flex:none;background:var(--soft);display:grid;place-items:center;font-size:22px}
+.crch>div{flex:1}.crch .pill{flex:none}
+.crcn{display:block;font-size:15px;line-height:1.35}
+.crcs{display:flex;justify-content:space-between;gap:10px;align-items:flex-end}
+.crcm{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;border-top:1px solid var(--line2);padding-top:10px}
+.crcm>span{display:flex;flex-direction:column;gap:2px}.crcm b{font-size:15px}
+.crcl{background:var(--soft);border-radius:10px;padding:8px 12px;font-size:13.5px}
+.crback{display:inline-flex;align-items:center;min-height:40px;font-size:14px;color:var(--accent);text-decoration:none;font-weight:500}
+.crbh .crch img{width:64px;height:64px}
+.crcamp{border-top:1px solid var(--line2)}.crcamp:first-child{border-top:0}.crcamp .crrow{border-top:0}
+.crasr{display:grid;grid-template-columns:minmax(0,1fr) 100px 90px 130px 130px 100px;gap:12px;align-items:center;padding:6px 20px 6px 36px;font-size:12.5px;color:var(--ink2);background:var(--soft);border-top:1px solid var(--line2)}
+@media (max-width:760px){ .crasr{grid-template-columns:minmax(0,1fr) 80px 80px;padding:6px 14px 6px 22px}.crasr>span:nth-child(3),.crasr>span:nth-child(5){display:none}.crasr>span:nth-child(6){display:none} .crcards{grid-template-columns:1fr} }
+
+.crmeta{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12.5px;color:var(--muted)}
+.crrow{display:grid;grid-template-columns:minmax(0,1fr) 100px 90px 130px 130px 100px;gap:12px;align-items:center;width:100%;padding:12px 20px;border:0;border-top:1px solid var(--line2);background:none;text-align:left;font:inherit;color:inherit;cursor:pointer;min-height:60px}
+.crrow.hd{min-height:40px;border-top:0;cursor:default;font-size:12px;color:var(--muted);font-weight:500}
+.crrow:not(.hd):hover{background:var(--soft)}
+.crrow .note{display:block}.crnm{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.crsg{margin-top:3px}.crdot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:0}
+.crdec ul{margin:6px 0 0;padding-left:18px;display:grid;gap:4px;font-size:13.5px}
+.crhow{padding:6px 20px}.crhow summary{cursor:pointer;min-height:40px;display:flex;align-items:center}.crhow ul{margin:4px 0 0;padding-left:18px;display:grid;gap:6px}
+.crsigs{display:grid;gap:6px;border:1px solid var(--line2);border-radius:10px;padding:10px 14px;font-size:13.5px}
+.crfun{display:grid;gap:4px}
+.crfr{display:grid;grid-template-columns:150px minmax(0,1fr) 80px 90px 90px;gap:10px;align-items:center;font-size:13.5px;min-height:30px}
+.crfr.hd{font-size:11.5px;color:var(--muted);min-height:18px}
+.crfb{height:14px;background:var(--line2);border-radius:3px;overflow:hidden}.crfb i{display:block;height:100%;background:var(--accent);border-radius:3px}
+.crfr.bad .crfb i{background:var(--bad)}.crfr.bad>span:first-child{color:var(--bad);font-weight:600}
+.crset{border:1px solid var(--line2);border-radius:10px;overflow:hidden}
+.crsr{display:grid;grid-template-columns:minmax(0,1fr) 80px 70px 60px 90px 80px 80px;gap:10px;align-items:center;padding:8px 14px;border-top:1px solid var(--line2);font-size:13px}
+.crsr.hd{border-top:0;font-size:11.5px;color:var(--muted);background:var(--soft)}.crsr .note{display:block}
+.aschips{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:4px}
+.aslist{max-height:260px;overflow:auto;border:1px solid var(--line2);border-radius:10px;padding:4px 10px}
+.asopt{display:flex;gap:8px;align-items:center;min-height:36px;font-size:13.5px;border-top:1px solid var(--line2)}.asopt:first-child{border-top:0}
+@media (max-width:760px){
+  .crrow{grid-template-columns:minmax(0,1fr) 96px;padding:12px 14px}.crrow>span:nth-child(3),.crrow>span:nth-child(5){display:none}.crrow.hd{display:none}
+  .crrow>span:first-child{grid-column:1/-1}
+  .crfr{grid-template-columns:96px minmax(0,1fr) 56px 50px;gap:8px}.crfr>span:nth-child(5){display:none}
+  .crsr{grid-template-columns:minmax(0,1fr) 70px 70px 70px}.crsr>span:nth-child(3),.crsr>span:nth-child(4),.crsr>span:nth-child(6){display:none}
+}
 </style>
 </head>
 <body>
@@ -646,7 +690,7 @@ a.gsrow:hover{background:var(--soft);color:inherit}
     <div class="me"><div id="me-av" class="av">?</div><div style="min-width:0"><div class="n" id="me-name">-</div><div class="r" id="me-role">-</div></div><button id="btn-logout" type="button">ออก</button></div>
     <div><div class="grp-l">ทั่วไป</div><div class="nav"><a href="#/me" id="nav-me">งานของฉัน</a><a href="#/overview" id="nav-overview">Overview</a><a href="#/team" id="nav-team">ทีมงาน (Workload)</a><a href="#/archive" id="nav-archive">คลังงานที่เสร็จแล้ว</a></div></div>
     <div><div class="grp-l">PROJECT</div><div class="nav"><a href="#/projects" id="nav-projects">Project</a><a href="#/design" id="nav-design">Design</a><a href="#/supplier" id="nav-supplier">Supplier</a><a href="#/forecast" id="nav-forecast">Forecast</a><a href="#/incoming" id="nav-incoming">Inventory (Project)</a><a href="#/marketing" id="nav-marketing">Marketing & PR</a><a href="#/ecom" id="nav-ecom">E-Commerce</a></div></div>
-    <div><div class="grp-l">รายงานรวม</div><div class="nav"><a href="#/sales" id="nav-sales">Total Sales</a><a href="#/stock" id="nav-stock">Inventory คงเหลือ</a><a href="#/live" id="nav-live">Live</a><a href="#/event" id="nav-event">Event</a><a href="#/oem" id="nav-oem">ยอดขาย OEM</a><a href="#/recovery" id="nav-recovery">คืนทุน & โปรโมชัน</a><a href="#/todo" id="nav-todo">ข้อมูลที่ต้องเติม</a></div></div>
+    <div><div class="grp-l">รายงานรวม</div><div class="nav"><a href="#/sales" id="nav-sales">Total Sales</a><a href="#/stock" id="nav-stock">Inventory คงเหลือ</a><a href="#/live" id="nav-live">Live</a><a href="#/event" id="nav-event">Event</a><a href="#/ads" id="nav-ads">Campaign ROI</a><a href="#/oem" id="nav-oem">ยอดขาย OEM</a><a href="#/recovery" id="nav-recovery">คืนทุน & โปรโมชัน</a><a href="#/todo" id="nav-todo">ข้อมูลที่ต้องเติม</a></div></div>
     <div id="nav-admin-grp" hidden><div class="grp-l">ADMIN</div><div class="nav"><a href="#/members" id="nav-members" class="adm">จัดการสมาชิก</a><a href="#/admin" id="nav-admin" class="adm">หลังบ้าน · ประวัติแก้ไข</a></div></div>
     <div class="syncbox" id="syncbox"><b>สถานะการซิงก์ข้อมูล</b><div>กำลังโหลด…</div></div>
   </nav>
@@ -902,6 +946,16 @@ a.gsrow:hover{background:var(--soft);color:inherit}
     <div class="controls"><input class="inp" id="ev-q" style="width:240px;max-width:100%" placeholder="ค้นหางาน" aria-label="ค้นหางาน"><label style="display:flex;gap:6px;align-items:center;min-height:40px;font-size:13.5px"><input type="checkbox" id="ev-hid"> แสดงงานที่ซ่อน</label></div>
     <div id="ev-body"></div>
   </div>
+  <div id="page-ads" class="pg" hidden>
+    <header class="top"><div style="min-width:0"><h1>Campaign ROI · Meta Ads</h1><div class="muted" style="margin-top:4px">Ads ที่ยิงไปคุ้มไหม: เงินที่ใช้ → คนที่เข้าเว็บ → ยอดขายที่กลับมา · แยกยอดจาก Ads จริง (UTM) กับยอดรวมทุกช่องทาง</div></div>
+      <div class="controls"><select class="sel" id="cr-days" aria-label="ช่วงเวลา"></select><span id="cr-custom" class="lvcus" hidden><input class="inp" type="date" id="cr-from" aria-label="ตั้งแต่วันที่"><span class="note">ถึง</span><input class="inp" type="date" id="cr-to" aria-label="ถึงวันที่"></span>
+        <button class="btn" id="cr-reload" type="button">โหลดใหม่</button><button class="btn" id="cr-up" type="button" hidden>อัปโหลดไฟล์ Ads Manager</button><button class="btn" id="cr-cost" type="button" hidden>ส่งงบเข้าต้นทุน</button>
+        <input type="file" id="cr-file" accept=".csv,.xlsx" hidden></div></header>
+    <div id="cr-info"></div>
+    <section class="kpis" id="cr-kpis"></section>
+    <div id="cr-decide"></div>
+    <div id="cr-body" style="display:grid;gap:14px"></div>
+  </div>
   <div id="page-todo" class="pg" hidden>
     <header class="top"><div style="min-width:0"><h1>ข้อมูลที่ต้องเติม</h1><div class="muted" style="margin-top:4px">รวมทุกจุดที่ข้อมูลยังไม่ครบ ทำให้ยอดขาย ทุน และสต็อกในรายงานคลาดเคลื่อน · เติมได้จากหน้านี้เลย</div></div>
       <div class="controls"><button class="btn" id="td-reload" type="button">โหลดใหม่</button></div></header>
@@ -1010,6 +1064,10 @@ const API = DEMO ? DEMO.api : {
   recovery: () => rpc('dash_recovery'),
   trueCost: () => rpc('dash_true_cost'),
   pricing: () => rpc('dash_pricing'),
+  adsRoi: (f, t) => rpc('dash_campaign_roi', { p_from:f, p_to:t }),
+  adsCampaignSave: p => rpc('ad_campaign_save', { p }),
+  adsImport: p => rpc('ad_insights_import', { p }),
+  adsToCost: m => rpc('ads_to_mkt_spend', { p_month:m }),
   mycloudSave: p => rpc('mycloud_bill_save', { p }),
   mycloudDelete: m => rpc('mycloud_bill_delete', { p_month:m }),
   mktSave: p => rpc('mkt_spend_save', { p }),
@@ -1116,7 +1174,7 @@ function rangeDates(){
 }
 function parseHash(){
   const h = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
-  st.page = h.startsWith('live') ? 'live' : h.startsWith('event') ? 'event' : h.startsWith('todo') ? 'todo' : h.startsWith('ecom') ? 'ecom' : h.startsWith('stock') ? 'stock' : h.startsWith('oem') ? 'oem' : h.startsWith('members') ? 'members' : h.startsWith('archive') ? 'archive' : /^me(\/|$)/.test(h) ? 'me' : h.startsWith('overview') ? 'overview' : h.startsWith('projects') ? 'projects' : h.startsWith('design') ? 'design' : h.startsWith('supplier') ? 'supplier' : h.startsWith('incoming') ? 'incoming' : h.startsWith('forecast') ? 'forecast' : h.startsWith('marketing') ? 'marketing' : h.startsWith('recovery') ? 'recovery' : h.startsWith('team') ? 'team' : h.startsWith('admin') ? 'admin' : h.startsWith('members') ? 'members' : 'sales';
+  st.page = h.startsWith('live') ? 'live' : h.startsWith('ads') ? 'ads' : h.startsWith('event') ? 'event' : h.startsWith('todo') ? 'todo' : h.startsWith('ecom') ? 'ecom' : h.startsWith('stock') ? 'stock' : h.startsWith('oem') ? 'oem' : h.startsWith('members') ? 'members' : h.startsWith('archive') ? 'archive' : /^me(\/|$)/.test(h) ? 'me' : h.startsWith('overview') ? 'overview' : h.startsWith('projects') ? 'projects' : h.startsWith('design') ? 'design' : h.startsWith('supplier') ? 'supplier' : h.startsWith('incoming') ? 'incoming' : h.startsWith('forecast') ? 'forecast' : h.startsWith('marketing') ? 'marketing' : h.startsWith('recovery') ? 'recovery' : h.startsWith('team') ? 'team' : h.startsWith('admin') ? 'admin' : h.startsWith('members') ? 'members' : 'sales';
   fc.id = (h.match(/^forecast\/(\d+)/) || [])[1] ? +h.match(/^forecast\/(\d+)/)[1] : null;
   proj.sid = (h.match(/^supplier\/(\d+)/) || [])[1] ? +h.match(/^supplier\/(\d+)/)[1] : null;
   proj.id = (h.match(/^projects\/(\d+)/) || [])[1] ? +h.match(/^projects\/(\d+)/)[1] : null;
@@ -1127,11 +1185,11 @@ function parseHash(){
   else { st.view='home'; st.coll=null; st.prod=null; }
 }
 const go = h => { location.hash = h; };
-const TITLES = { me:'งานของฉัน', overview:'Overview', projects:'Project', design:'Design', supplier:'Supplier', incoming:'Inventory (Project)', forecast:'Forecast', marketing:'Marketing & PR', recovery:'คืนทุน & โปรโมชัน', team:'ทีมงาน', archive:'คลังงานที่เสร็จแล้ว', todo:'ข้อมูลที่ต้องเติม', live:'Live', event:'Event', ecom:'E-Commerce', admin:'หลังบ้าน', members:'จัดการสมาชิก', sales:'Total Sales', stock:'Inventory', oem:'ยอดขาย OEM' };
+const TITLES = { me:'งานของฉัน', overview:'Overview', projects:'Project', design:'Design', supplier:'Supplier', incoming:'Inventory (Project)', forecast:'Forecast', marketing:'Marketing & PR', recovery:'คืนทุน & โปรโมชัน', team:'ทีมงาน', archive:'คลังงานที่เสร็จแล้ว', todo:'ข้อมูลที่ต้องเติม', live:'Live', event:'Event', ads:'Campaign ROI', ecom:'E-Commerce', admin:'หลังบ้าน', members:'จัดการสมาชิก', sales:'Total Sales', stock:'Inventory', oem:'ยอดขาย OEM' };
 const PJPAGES = ['me','overview','team','projects','design','supplier','incoming','forecast'];
 addEventListener('hashchange', () => { parseHash(); st.q=''; $('q').value=''; st.limit=30; route(); window.scrollTo(0,0); closeMenu(); });
 function route(){ const pg = st.page;
-  for (const k of ['me','overview','team','archive','todo','live','event','ecom','projects','design','supplier','incoming','forecast','marketing','recovery','admin','members','sales','stock','oem']) { $('page-'+k).hidden = pg!==k; if (pg===k) $('nav-'+k).setAttribute('aria-current','page'); else $('nav-'+k).removeAttribute('aria-current'); }
+  for (const k of ['me','overview','team','archive','todo','live','event','ads','ecom','projects','design','supplier','incoming','forecast','marketing','recovery','admin','members','sales','stock','oem']) { $('page-'+k).hidden = pg!==k; if (pg===k) $('nav-'+k).setAttribute('aria-current','page'); else $('nav-'+k).removeAttribute('aria-current'); }
   $('pj-err').hidden = true;
   document.querySelector('.topbar b').textContent = TITLES[pg];
   if (PJPAGES.includes(pg)) { document.title = TITLES[pg] + ' · CuteBoy'; loadProjects(); if (pg==='overview') loadOverview(); return; }
@@ -1140,6 +1198,7 @@ function route(){ const pg = st.page;
   if (pg==='members') { document.title = 'จัดการสมาชิก · CuteBoy'; loadMembers(); return; }
   if (pg==='todo') { document.title = 'ข้อมูลที่ต้องเติม · CuteBoy'; if (!proj.data) loadProjects(); loadTodo(); return; }
   if (pg==='live') { document.title = 'Live · CuteBoy'; $('lv-vat').value = st.vat; loadLive(); return; }
+  if (pg==='ads') { document.title = 'Campaign ROI · CuteBoy'; loadAds(); return; }
   if (pg==='event') { document.title = 'Event · CuteBoy'; $('ev-vat').value = st.vat; loadEvents(); return; }
   if (pg==='ecom') { document.title = 'E-Commerce · CuteBoy'; loadEcom(); return; }
   if (pg==='admin') { document.title = 'หลังบ้าน · CuteBoy'; $('ad-from').value = adm.from; $('ad-to').value = adm.to; loadAdmin(); return; }
@@ -4118,6 +4177,355 @@ function priceDetail(p){
     <div class="bka"><a class="btn btn-sm" href="#/sales/p/${p.id}">ดูยอดขายสินค้านี้</a>${st.canPromo && p.stock > 0 ? `<button class="btn btn-sm" type="button" data-promo-p="${p.id}">+ ตั้งโปร</button>` : ''}</div></div>`;
 }
 document.addEventListener('click', e => { const r = e.target.closest('[data-prc]'); if (!r) return; const id = +r.dataset.prc; prc.open.has(id) ? prc.open.delete(id) : prc.open.add(id); renderPricing(); });
+
+// ---------- Campaign ROI (Meta Ads คุ้มไหม) ----------
+// 3 มุม: เงินที่ใช้ → คนที่เข้ามา → ยอดขายที่กลับมา · Meta = ตัวเลขขั้นสูง · UTM บนเว็บ = ขั้นต่ำ · ยอดสินค้าทุกช่องทาง = ภาพรวม (Blended)
+const ads = { data:null, range:'30', from:null, to:null, key:null, hid:false, sort:'spend', view:'coll' };
+function adsRange(){
+  if (ads.range.startsWith('m:')) { const [y, m] = ads.range.slice(2).split('-').map(Number); const f = `${ads.range.slice(2)}-01`, t = new Date(Date.UTC(y, m, 0)).toISOString().slice(0, 10);
+    return { from: f, to: t > today ? today : t, label: `${TMF[m - 1]} ${y}` }; }
+  if (ads.range === 'custom' && ads.from && ads.to) return { from: ads.from <= ads.to ? ads.from : ads.to, to: ads.from <= ads.to ? ads.to : ads.from, label: `${shortDate(ads.from)} – ${shortDate(ads.to)}` };
+  const n = +ads.range || 30; return { from: addDays(today, -n + 1), to: today, label: `${n} วันล่าสุด` };
+}
+const adx = (a, b) => b > 0 ? a / b : null;                                   // หารแบบกันศูนย์
+const xx = v => v == null ? '–' : (v >= 100 ? Math.round(v) : v >= 10 ? v.toFixed(1) : v.toFixed(2)) + 'x';
+const pc = v => v == null ? '–' : (v * 100 >= 10 ? Math.round(v * 100) : (v * 100).toFixed(1)) + '%';
+const adsKind = c => (/live/i.test(c.name || '') || (c.clk > 20 && c.lpv < c.clk * .2)) ? 'live' : 'web';
+const adsHasScope = c => c.scope_type && c.scope_type !== 'none';
+function adsOverlap(c, all){                                                   // แคมเปญที่โปรโมตสินค้าชุดเดียวกัน (ใช้รวมงบตอนคิด Blended ROAS)
+  if (!adsHasScope(c)) return [c];
+  return all.filter(k => k.id === c.id || (adsHasScope(k) && (k.scope_type === 'all' || c.scope_type === 'all'
+    || (k.scope_type === c.scope_type && (k.scope_values || []).some(v => (c.scope_values || []).includes(v))))));
+}
+function adsLift(c){                                                           // ก่อน vs หลังยิง (ยอดทุกช่องทางของสินค้าที่ผูกไว้)
+  const s = c.scope; if (!s) return null;
+  const bo = s.bn / s.bdays, bv = s.bv / s.bdays, no = s.n / s.days, nv = s.v / s.days;
+  return { bo, bv, no, nv, lo: bo > 0 ? no / bo - 1 : null, lv: bv > 0 ? nv / bv - 1 : null };
+}
+function adsSignals(c, all){
+  const S = [], add = (lvl, t, d) => S.push({ lvl, t, d });
+  if (adsKind(c) === 'live') { add('info', 'แคมเปญดันคนดูไลฟ์', 'คนไม่ได้เข้าเว็บ ตัวเลขเว็บ/ROAS จึงใช้ไม่ได้ · ดูยอดของรอบนั้นที่หน้า Live'); return S; }
+  const f = Math.max(+c.freq7 || 0, +c.freq || 0);
+  if (f > 3) add('bad', `Frequency ${f.toFixed(1)} · คนเห็นซ้ำเยอะ`, 'เปลี่ยนครีเอทีฟก่อนเพิ่มงบ');
+  else if (f > 2.5) add('warn', `Frequency ${f.toFixed(1)} · ใกล้ 3 แล้ว`, 'เตรียมครีเอทีฟชุดใหม่');
+  if (c.pur > 0 && c.pur < 3) add('warn', `Meta นับได้แค่ ${c.pur} ออเดอร์`, 'ROAS จาก 1–2 ออเดอร์ยังเชื่อไม่ได้ ให้ดู Funnel ประกอบ');
+  if (!c.pur && c.spend >= 500) add('bad', `ใช้ไป ${baht(c.spend)} ยังไม่มีออเดอร์`, 'เช็ก Funnel ว่าหลุดที่ขั้นไหน');
+  if (c.ic >= 4 && c.pur / c.ic < .35) add('bad', `ถึง Checkout ${fmt(c.ic)} คน จ่ายจริง ${fmt(c.pur)}`, 'ปัญหาน่าจะอยู่ที่หน้าเว็บ (ค่าส่ง / ราคา / วิธีจ่าย) ไม่ใช่ที่ Ads');
+  if (c.lpv >= 300 && c.atc / c.lpv < .02) add('warn', `เข้าเว็บ ${fmt(c.lpv)} คน ใส่ตะกร้าแค่ ${pc(c.atc / c.lpv)}`, 'คลิกถูกแต่ไม่ซื้อ → กลุ่มเป้าหมายหรือสินค้าในโฆษณาไม่ตรง');
+  if (c.clk >= 100 && c.lpv / c.clk < .6) add('warn', `คลิก ${fmt(c.clk)} ถึงเว็บจริง ${pc(c.lpv / c.clk)}`, 'คนหลุดก่อนหน้าเว็บโหลดเสร็จ · เช็กความเร็วเว็บ / ลิงก์');
+  const D = (c.daily || []).filter(x => x.spend > 0);                        // ยอดรายวันเริ่มแผ่ว: ออเดอร์ 3 วันหลัง vs ช่วงก่อนหน้า
+  const dv = x => Math.max(+x.pur || 0, +x.utm_n || 0);
+  if (D.length >= 5) { const last = D.slice(-3), prev = D.slice(0, -3), a = last.reduce((s, x) => s + dv(x), 0) / 3, b = prev.reduce((s, x) => s + dv(x), 0) / prev.length;
+    if (b >= .8 && a < b * .6) add('warn', `ออเดอร์จาก Ads เริ่มแผ่ว (${a.toFixed(1)} จาก ${b.toFixed(1)}/วัน)`, f > 2 ? 'Frequency เริ่มสูง · เปลี่ยนครีเอทีฟ' : 'ดู Frequency และครีเอทีฟ'); }
+  const L = adsLift(c); if (L && L.lo != null && L.lo > .3) add('good', `ยอดสินค้าเพิ่มจากช่วงก่อนยิง +${Math.round(L.lo * 100)}% (ออเดอร์/วัน)`, 'Ads น่าจะช่วยจริง');
+  else if (L && L.lo != null && L.lo < .05 && c.spend > 300) add('warn', 'ยอดสินค้าทุกช่องทางไม่ขยับจากก่อนยิง', `ก่อนยิง ${L.bo.toFixed(1)} → หลังยิง ${L.no.toFixed(1)} ออเดอร์/วัน · Ads อาจแค่ดึงคนที่จะซื้ออยู่แล้ว`);
+  const best = adsBest(all); if (best && best.id === c.id) add('good', 'ต้นทุนต่อออเดอร์ต่ำสุดในช่วงนี้', 'ถ้าจะเพิ่มงบ ย้ายมาที่แคมเปญนี้ก่อน');
+  return S;
+}
+function adsBest(all){ const W = (all || []).filter(c => adsKind(c) === 'web' && c.pur >= 1 && !c.hidden), b = [...W].sort((a, b) => a.spend / a.pur - b.spend / b.pur)[0]; return W.length >= 2 && b.pur >= 2 ? b : null; }
+const bahtS = v => v != null && v < 100 ? '฿' + (+v).toFixed(2) : baht(v);
+const SIGC = { bad:'var(--bad)', warn:'#8A5A00', good:'var(--good)', info:'var(--muted)' };
+const sigDot = l => `<i class="crdot" style="background:${SIGC[l]}"></i>`;
+
+async function loadAds(force){
+  const r = adsRange(), key = r.from + r.to;
+  if (!force && ads.data && ads.key === key) { renderAds(); return; }
+  $('cr-body').innerHTML = '<div class="card"><div class="sk" style="height:260px"></div></div>';
+  try { ads.data = await API.adsRoi(r.from, r.to); ads.key = key; renderAds(); }
+  catch(e){ $('cr-body').innerHTML = `<div class="errbox"><div><b>โหลดไม่สำเร็จ</b><div class="note">${esc(e.message || e)}</div></div><button class="btn btn-p" type="button" onclick="loadAds(true)">ลองอีกครั้ง</button></div>`; }
+}
+function renderAds(){
+  const d = ads.data; if (!d) return; const r = adsRange();
+  $('cr-days').value = ads.range; $('cr-custom').hidden = ads.range !== 'custom'; $('cr-from').value = r.from; $('cr-to').value = r.to;
+  $('cr-up').hidden = !d.can_edit; $('cr-cost').hidden = !d.can_edit || !d.campaigns.length;
+  const all = d.campaigns, C = all.filter(c => ads.hid || !c.hidden), W = C.filter(c => adsKind(c) === 'web');
+  const sum = (A, k) => A.reduce((s, c) => s + (+c[k] || 0), 0), sp = sum(C, 'spend'), wsp = sum(W, 'spend');
+  const best = adsBest(C), cov = d.web_orders ? d.web_with_attrib / d.web_orders : 1;
+  $('cr-info').innerHTML = !all.length ? '' : `<div class="crmeta"><span>ข้อมูล Meta ล่าสุด <b>${d.synced ? esc(shortDate(d.synced)) + ' ' + hm(d.synced) : '–'}</b></span>
+      <span>ที่มาออเดอร์เว็บ <b>${fmt(d.web_with_attrib)}/${fmt(d.web_orders)}</b> ออเดอร์${cov < .8 ? ' · <b style="color:var(--bad)">ยังไม่ครบ ยอด UTM จะต่ำกว่าจริง</b>' : ''}</span>
+      <span>ยอดขายเข้าระบบถึง <b>${d.last_sale ? esc(shortDate(d.last_sale)) : '–'}</b></span></div>`;
+  if (!all.length) {
+    $('cr-kpis').innerHTML = ''; $('cr-decide').innerHTML = '';
+    $('cr-body').innerHTML = `<section class="card"><div class="empty" style="text-align:left;max-width:640px;margin:0 auto">
+      <b>ยังไม่มีข้อมูล Meta Ads ในช่วง ${esc(r.label)}</b>
+      <p class="note">ตั้งค่าครั้งเดียว: ใส่ META_TOKEN (สิทธิ์ ads_read อย่างเดียว) และ META_AD_ACCOUNT ใน Supabase Secrets แล้ว deploy ฟังก์ชัน meta-sync · ระบบจะดึงทุกชั่วโมง</p>
+      <p class="note">หรือ Export จาก Ads Manager (Breakdown ตามวัน ระดับ Ad set พร้อมคอลัมน์ Campaign ID / Ad set ID) แล้วกด "อัปโหลดไฟล์ Ads Manager"</p></div></section>`;
+    return;
+  }
+  const mp = sum(W, 'pur'), mv = sum(W, 'pval'), un = sum(W, 'utm_n'), uv = sum(W, 'utm_v');
+  $('cr-kpis').innerHTML = `
+    <div class="card"><div class="lbl">งบที่ใช้</div><div class="kpi">${baht(sp)}</div><div class="delta">${fmt(C.length)} แคมเปญ · ${esc(r.label)}${sp > wsp ? ` · ดันไลฟ์ ${baht(sp - wsp)}` : ''}</div></div>
+    <div class="card"><div class="lbl">ยอดที่ Meta นับ <span class="note">(ขั้นสูง)</span></div><div class="kpi">${baht(mv)}</div><div class="delta">${fmt(mp)} ออเดอร์ · ROAS <b>${xx(adx(mv, wsp))}</b></div></div>
+    <div class="card"><div class="lbl">ยอดจาก UTM บนเว็บ <span class="note">(ขั้นต่ำ)</span></div><div class="kpi">${baht(uv)}</div><div class="delta">${fmt(un)} ออเดอร์ · ROAS <b>${xx(adx(uv, wsp))}</b></div></div>
+    <div class="card"><div class="lbl">ต้นทุนต่อออเดอร์ (CPA)</div><div class="kpi">${mp ? baht(wsp / mp) : '–'}</div><div class="delta">${best ? `ต่ำสุด ${esc(adsShort(best.name))} ${baht(best.spend / best.pur)}` : 'ตามออเดอร์ที่ Meta นับ'}</div></div>`;
+  // การตัดสินใจ: ย้ายงบไปแคมเปญ CPA ต่ำสุด / เปลี่ยนครีเอทีฟ / แก้หน้าเว็บ
+  const R = W.filter(c => c.pur >= 1).sort((a, b) => a.spend / a.pur - b.spend / b.pur), tips = [];
+  if (R.length >= 2 && R[R.length - 1].spend / R[R.length - 1].pur > R[0].spend / R[0].pur * 2)
+    tips.push(`<b>ย้ายงบ</b> จาก ${esc(adsShort(R[R.length - 1].name))} (${baht(R[R.length - 1].spend / R[R.length - 1].pur)}/ออเดอร์) ไป ${esc(adsShort(R[0].name))} (${baht(R[0].spend / R[0].pur)}/ออเดอร์)`);
+  const hf = W.filter(c => Math.max(+c.freq7 || 0, +c.freq || 0) > 3); if (hf.length) tips.push(`<b>เปลี่ยนครีเอทีฟ</b> ก่อนเพิ่มงบ: ${hf.map(c => esc(adsShort(c.name))).join(', ')} (Frequency เกิน 3)`);
+  const ck = W.filter(c => c.ic >= 4 && c.pur / c.ic < .35); if (ck.length) tips.push(`<b>เช็กหน้าเว็บ</b>: ${ck.map(c => esc(adsShort(c.name))).join(', ')} คนถึง Checkout แต่จ่ายจริงน้อย`);
+  const ns = W.filter(c => !adsHasScope(c)); if (ns.length && d.can_edit) tips.push(`<b>ผูกสินค้า</b> ให้ ${fmt(ns.length)} แคมเปญ เพื่อดูยอดก่อน/หลังยิง และ Blended ROAS (กดที่แคมเปญ)`);
+  $('cr-decide').innerHTML = tips.length ? `<section class="card crdec"><div class="lbl">ควรทำอะไรต่อ</div><ul>${tips.map(t => `<li>${t}</li>`).join('')}</ul></section>` : '';
+  const nh = all.filter(c => c.hidden).length, sel = adsHashSel();
+  const top = `<div class="controls"><div class="seg" id="cr-view" role="group" aria-label="มุมมอง">${segHtml([['coll', 'ตาม Collection'], ['list', 'ทุกแคมเปญ']], sel ? 'coll' : ads.view, 'data-k')}</div>
+      ${!sel && ads.view === 'list' ? `<div class="seg" id="cr-sort" role="group" aria-label="เรียงตาม">${segHtml([['spend', 'งบมากสุด'], ['cpa', 'CPA ต่ำสุด'], ['roas', 'ROAS สูงสุด'], ['start', 'เริ่มล่าสุด']], ads.sort, 'data-k')}</div>` : ''}
+      ${nh ? `<label style="display:flex;gap:6px;align-items:center;min-height:40px;font-size:13.5px"><input type="checkbox" id="cr-hid" ${ads.hid ? 'checked' : ''}> แสดงที่ซ่อน (${nh})</label>` : ''}</div>`;
+  const B = adsBuckets(d, C), b = sel ? B.find(x => x.key === sel) : null;
+  $('cr-kpis').hidden = !!sel; $('cr-decide').hidden = !!sel;   // หน้า Collection: โฟกัสเฉพาะ Collection นั้น
+  $('cr-body').innerHTML = top + (b ? adsBucketHtml(b, C) : sel ? `<section class="card"><div class="empty">ไม่มีแคมเปญของ ${esc(sel.replace(/^\w+\|/, ''))} ในช่วงนี้ · <a href="#/ads">กลับไปดูทุก Collection</a></div></section>`
+    : ads.view === 'list' ? adsListHtml(C, C) : adsCardsHtml(B)) + ADS_HOW;
+}
+const ADS_HOW = `<details class="card crhow"><summary class="lbl">▸ วิธีอ่านหน้านี้</summary>
+      <ul class="note">
+        <li><b>Meta นับ</b> = ขั้นสูง (รวมคนที่ดู Ads แล้วกลับมาซื้อทีหลังภายใน 7 วัน) · <b>UTM บนเว็บ</b> = ขั้นต่ำ (คลิก Ads แล้วซื้อในการเข้าเว็บครั้งนั้น นับจากออเดอร์จริง ตัดยกเลิก/คืนเงิน) → ผลจริงอยู่ระหว่างสองตัวนี้</li>
+        <li><b>CPA</b> = งบ ÷ ออเดอร์ ใช้เทียบแคมเปญได้ยุติธรรมที่สุด · ROAS จาก 1–2 ออเดอร์ยังเชื่อไม่ได้ ต้องดู Funnel ประกอบ</li>
+        <li><b>ยอดขาย Collection</b> = ยอดสินค้าใน Collection ทุกช่องทาง (รวมคนที่ไม่ได้มาจาก Ads) ใช้ดูภาพรวมเท่านั้น · เทียบ "ก่อน vs หลังยิง" ถ้ายอด/วันขยับชัด = Ads ช่วยจริง</li>
+        <li>แคมเปญที่ผูกหลาย Collection: งบและออเดอร์จะแบ่งเท่าๆ กันให้แต่ละ Collection · Reach ของหลายแคมเปญบวกกันไม่ได้ · Frequency เกิน 3 = ควรเปลี่ยนครีเอทีฟ</li></ul></details>`;
+const adsHashSel = () => { const m = decodeURIComponent(location.hash).match(/^#\/ads\/c\/(.+)$/); return m ? m[1] : null; };
+const adsTopSig = (c, C) => { const sg = adsSignals(c, C); return sg.find(x => x.lvl === 'bad') || sg.find(x => x.lvl === 'warn') || sg.find(x => x.lvl === 'good') || sg[0]; };
+// จัดแคมเปญเข้าการ์ด: Collection / Group ที่ผูกไว้ · ทั้งร้าน · ดันไลฟ์ · ยังไม่ผูก (แคมเปญที่ผูกหลาย Collection แบ่งงบเท่าๆ กัน)
+function adsBuckets(d, C){
+  const M = new Map(), get = (key, name, kind, extra) => { if (!M.has(key)) M.set(key, { key, name, kind, items: [], spend: 0, pur: 0, pval: 0, utm_n: 0, utm_v: 0, lpv: 0, ...extra }); return M.get(key); };
+  for (const c of C) {
+    let keys;
+    if (adsKind(c) === 'live') keys = [['__live', 'ดันคนดู Live', 'live']];
+    else if (c.scope_type === 'collection' || c.scope_type === 'group') keys = (c.scope_values || []).map(v => [`${c.scope_type}|${v}`, v, c.scope_type]);
+    else if (c.scope_type === 'all') keys = [['__all', 'ทั้งร้าน / แบรนด์', 'all']];
+    else keys = [['__none', 'ยังไม่ผูก Collection', 'none']];
+    const sh = 1 / Math.max(1, keys.length);
+    for (const [key, name, kind] of keys) {
+      const s = kind === 'collection' || kind === 'group' ? (d.scopes || []).find(x => x.t === kind && x.val === name) : null;
+      const b = get(key, name, kind, { st: s || null, img: s?.img || null, grp: s?.grp || (kind === 'group' ? name : null) });
+      b.items.push({ c, sh });
+      for (const k of ['spend', 'pur', 'pval', 'utm_n', 'utm_v', 'lpv']) b[k] += (+c[k] || 0) * sh;
+    }
+  }
+  for (const b of M.values()) {
+    const I = b.items.map(x => x.c);
+    b.n = I.length; b.nas = I.reduce((s, c) => s + (c.adsets || []).length, 0); b.active = I.some(c => c.status === 'ACTIVE');
+    b.d1 = I.map(c => c.d1).sort()[0]; b.d2 = I.map(c => c.d2).sort().pop(); b.shared = b.items.some(x => x.sh < 1);
+    const sg = I.flatMap(c => adsSignals(c, C)).filter(x => !/^Meta นับได้แค่|^ต้นทุนต่อออเดอร์ต่ำสุด/.test(x.t)); b.sig = sg.find(x => x.lvl === 'bad') || sg.find(x => x.lvl === 'warn') || sg.find(x => x.lvl === 'good');
+    if (b.st) { const s = b.st; b.lift = { bo: s.bn / s.bdays, no: s.n / s.days, bv: s.bv / s.bdays, nv: s.v / s.days }; b.lift.lo = b.lift.bo > 0 ? b.lift.no / b.lift.bo - 1 : null; }
+  }
+  const last = { __none: 2, __live: 1 };
+  return [...M.values()].sort((a, b) => (last[a.key] || 0) - (last[b.key] || 0) || b.spend - a.spend);
+}
+const adsPct = v => v == null ? '–' : (v >= 0 ? '+' : '') + Math.round(v * 100) + '%';
+function adsCardsHtml(B){
+  if (!B.length) return '<section class="card"><div class="empty">ไม่มีแคมเปญ</div></section>';
+  return `<div class="crcards">${B.map(b => { const live = b.kind === 'live', none = b.kind === 'none', L = b.lift;
+    return `<a class="card crcard${none ? ' crnone' : ''}" href="#/ads/c/${encodeURIComponent(b.key)}">
+      <div class="crch">${b.img ? `<img src="${esc(b.img)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">` : `<span class="crph">${live ? '📺' : none ? '❔' : b.kind === 'all' ? '🏷️' : '📦'}</span>`}
+        <div style="min-width:0"><b class="crcn">${esc(b.name)}</b><div class="note">${b.grp && b.kind === 'collection' ? esc(b.grp) + ' · ' : b.kind === 'group' ? 'Group · ' : ''}${esc(shortDate(b.d1))}${b.d2 !== b.d1 ? ' – ' + esc(shortDate(b.d2)) : ''}</div></div>
+        ${b.active ? '<span class="pill p-ok">กำลังยิง</span>' : ''}</div>
+      <div class="crcs"><div><div class="lbl">ค่า Ads</div><div class="kpi" style="font-size:22px">${baht(b.spend)}</div></div>
+        <div style="text-align:right"><div class="lbl">แคมเปญ · Ad set</div><div class="kpi" style="font-size:22px">${fmt(b.n)} · ${fmt(b.nas)}</div></div></div>
+      ${live ? '<div class="note">คนไม่ได้เข้าเว็บ ดูผลที่หน้า Live</div>' : `<div class="crcm">
+        <span><span class="note">ROAS Meta</span><b>${xx(adx(b.pval, b.spend))}</b></span><span><span class="note">ROAS UTM</span><b>${xx(adx(b.utm_v, b.spend))}</b></span>
+        <span><span class="note">CPA</span><b>${b.pur >= .5 ? baht(b.spend / b.pur) : '–'}</b></span></div>`}
+      ${b.st ? `<div class="crcl"><span class="note">ยอด Collection ทุกช่องทาง</span> <b>${baht(b.st.v)}</b> · ${fmt(b.st.n)} ออเดอร์
+        <div class="note">ก่อนยิง ${L.bo.toFixed(1)} → ระหว่างยิง ${L.no.toFixed(1)} ออเดอร์/วัน <b style="color:${L.lo == null ? 'inherit' : L.lo >= .1 ? 'var(--good)' : L.lo < 0 ? 'var(--bad)' : '#8A5A00'}">${adsPct(L.lo)}</b></div></div>`
+        : none ? `<div class="crcl note">${fmt(b.n)} แคมเปญยังไม่ได้บอกว่าโปรโมต Collection ไหน · กดเพื่อผูก</div>` : ''}
+      ${b.sig && !live ? `<div class="note crsg">${sigDot(b.sig.lvl)}${esc(b.sig.t)}</div>` : ''}
+      ${b.shared ? '<div class="note">มีแคมเปญที่ยิงหลาย Collection · แบ่งงบเท่าๆ กัน</div>' : ''}</a>`; }).join('')}</div>`;
+}
+function adsBucketHtml(b, C){
+  const I = b.items, L = b.lift, s = b.st, live = b.kind === 'live';
+  return `<a class="crback" href="#/ads">← ทุก Collection</a>
+    <section class="card crbh"><div class="crch">${b.img ? `<img src="${esc(b.img)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">` : ''}<div style="min-width:0"><h2 style="margin:0;font-size:20px">${esc(b.name)}</h2>
+      <div class="note">${b.grp && b.kind === 'collection' ? esc(b.grp) + ' · ' : ''}ยิง ${esc(shortDate(b.d1))}${b.d2 !== b.d1 ? ' – ' + esc(shortDate(b.d2)) : ''} · ${fmt(b.n)} แคมเปญ · ${fmt(b.nas)} Ad set${b.shared ? ' · มีแคมเปญที่แบ่งงบกับ Collection อื่น' : ''}</div></div></div>
+    <div class="kpis sm" style="margin-top:12px"><div class="card"><div class="lbl">ค่า Ads</div><div class="kpi">${baht(b.spend)}</div><div class="delta">${b.lpv ? `เข้าเว็บ ${fmt(b.lpv)} คน · ${bahtS(b.spend / b.lpv)}/คน` : ''}</div></div>
+      <div class="card"><div class="lbl">Meta นับ</div><div class="kpi">${live ? '–' : xx(adx(b.pval, b.spend))}</div><div class="delta">${fmt(b.pur)} ออเดอร์ · ${baht(b.pval)}</div></div>
+      <div class="card"><div class="lbl">UTM บนเว็บ</div><div class="kpi">${live ? '–' : xx(adx(b.utm_v, b.spend))}</div><div class="delta">${fmt(b.utm_n)} ออเดอร์ · ${baht(b.utm_v)}</div></div>
+      <div class="card"><div class="lbl">ต้นทุนต่อออเดอร์</div><div class="kpi">${!live && b.pur >= .5 ? baht(b.spend / b.pur) : '–'}</div><div class="delta">${!live && b.utm_n >= .5 ? `UTM ${baht(b.spend / b.utm_n)}` : 'ตามที่ Meta นับ'}</div></div></div></section>
+    ${s ? `<h4 class="rnh" style="margin-top:14px">ยอด Collection ทุกช่องทาง · ก่อน vs หลังยิง</h4>
+      <div class="kpis sm"><div class="card"><div class="lbl">ก่อนยิง (${s.bdays} วัน)</div><div class="kpi">${L.bo.toFixed(1)}</div><div class="delta">ออเดอร์/วัน · ${baht(L.bv)}/วัน</div></div>
+        <div class="card"><div class="lbl">ระหว่างยิง (${s.days} วัน)</div><div class="kpi">${L.no.toFixed(1)}</div><div class="delta">ออเดอร์/วัน · ${baht(L.nv)}/วัน</div></div>
+        <div class="card"><div class="lbl">เปลี่ยนไป</div><div class="kpi" style="color:${L.lo == null ? 'inherit' : L.lo >= 0 ? 'var(--good)' : 'var(--bad)'}">${adsPct(L.lo)}</div><div class="delta">ยอดเงิน/วัน ${adsPct(L.bv > 0 ? L.nv / L.bv - 1 : null)}</div></div>
+        <div class="card"><div class="lbl">Blended ROAS</div><div class="kpi">${xx(adx(s.v, b.spend))}</div><div class="delta">${baht(s.v)} ÷ ค่า Ads ${baht(b.spend)}</div></div></div>
+      ${adsChart((s.daily || []).filter(x => x.d >= addDays(b.d1, -s.bdays)).map(x => ({ d: x.d, v: x.v, hi: x.d >= b.d1, tip: `${x.n} ออเดอร์` })), { label: 'ยอดขายรายวัน', fmt: baht, base: L.bv })}
+      <p class="note" style="margin:0">${fmt(s.n)} ออเดอร์ · ${fmt(s.units)} ชิ้น ระหว่างยิง · ${Object.entries(s.by_ch || {}).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${esc(k)} ${baht(v)}`).join(' · ')} · แท่งสีม่วง = วันที่ยิง Ads</p>` : ''}
+    <h4 class="rnh" style="margin-top:14px">แคมเปญ & Ad set (${fmt(b.n)} แคมเปญ · ${fmt(b.nas)} Ad set)</h4>
+    <section class="card" style="padding:0">${[...I].sort((x, y) => y.c.spend * y.sh - x.c.spend * x.sh).map(({ c, sh }) => { const t = adsTopSig(c, C), lv = adsKind(c) === 'live';
+      return `<div class="crcamp"><button type="button" class="crrow" data-ad="${esc(c.id)}">
+        <span style="min-width:0"><b class="crnm">${esc(c.name)}</b>
+          <span class="note">${adsStat(c.status)}${esc(shortDate(c.d1))}${c.d2 !== c.d1 ? ' – ' + esc(shortDate(c.d2)) : ''} · ${fmt((c.adsets || []).length)} Ad set${sh < 1 ? ` · แบ่งงบ ${Math.round(sh * 100)}% (ผูก ${(c.scope_values || []).length} Collection)` : ''}${b.kind === 'none' && (c.suggest || []).length ? ` · แนะนำ: ${esc(c.suggest[0])}` : ''}</span>
+          ${t ? `<span class="note crsg">${sigDot(t.lvl)}${esc(t.t)}</span>` : ''}</span>
+        <span class="num"><b>${baht(c.spend)}</b>${c.freq ? `<div class="note">Freq ${(+c.freq).toFixed(1)}</div>` : ''}</span>
+        <span class="num">${lv ? '<span class="note">ไลฟ์</span>' : `${fmt(c.lpv)}<div class="note">เข้าเว็บ</div>`}</span>
+        <span class="num">${lv ? '–' : `<b>${fmt(c.pur)}</b> · ${baht(c.pval)}<div class="note">Meta ${xx(adx(c.pval, c.spend))}</div>`}</span>
+        <span class="num">${lv ? '–' : `<b>${fmt(c.utm_n)}</b> · ${baht(c.utm_v)}<div class="note">UTM ${xx(adx(c.utm_v, c.spend))}</div>`}</span>
+        <span class="num">${lv ? '–' : c.pur ? `<b>${baht(c.spend / c.pur)}</b><div class="note">CPA</div>` : '<span class="note">ยังไม่มี</span>'}</span></button>
+        ${(c.adsets || []).map(a => `<div class="crasr"><span style="min-width:0">↳ ${esc(String(a.name || '').startsWith(c.name) ? (String(a.name).slice(c.name.length).trim() || 'ชุดหลัก') : a.name)}${a.freq ? ` <span class="note">Freq ${(+a.freq).toFixed(1)}</span>` : ''}</span>
+          <span class="num">${baht(a.spend)}</span><span class="num">${lv ? '' : fmt(a.lpv)}</span><span class="num">${lv ? '' : `${fmt(a.pur)} · ${baht(a.pval)}`}</span><span class="num">${lv ? '' : `${fmt(a.utm_n)} · ${baht(a.utm_v)}`}</span><span class="num">${!lv && a.pur ? baht(a.spend / a.pur) : '–'}</span></div>`).join('')}</div>`; }).join('')}</section>
+    <p class="note">กดที่แคมเปญเพื่อดู Funnel กราฟรายวัน${ads.data?.can_edit ? ' และผูก / ย้าย Collection' : ''}</p>`;
+}
+function adsListHtml(C){
+  const S = [...C].sort((a, b) => ads.sort === 'cpa' ? (a.pur ? a.spend / a.pur : 1e9) - (b.pur ? b.spend / b.pur : 1e9) : ads.sort === 'roas' ? (b.pval / b.spend) - (a.pval / a.spend) : ads.sort === 'start' ? String(b.d1).localeCompare(String(a.d1)) : b.spend - a.spend);
+  return `<section class="card" style="padding:0"><div class="crrow hd"><span>แคมเปญ</span><span class="num">งบ</span><span class="num">เข้าเว็บ</span><span class="num">Meta นับ</span><span class="num">UTM บนเว็บ</span><span class="num">CPA</span></div>
+    ${S.map(c => { const sg = adsSignals(c, C), live = adsKind(c) === 'live', top = adsTopSig(c, C);
+      return `<button type="button" class="crrow" data-ad="${esc(c.id)}">
+        <span style="min-width:0"><b class="crnm">${esc(c.name)}</b>
+          <span class="note">${adsStat(c.status)}${esc(shortDate(c.d1))}${c.d2 !== c.d1 ? ' – ' + esc(shortDate(c.d2)) : ''}${adsHasScope(c) ? ' · ' + esc(adsScopeTxt(c)) : live ? '' : ' · <span style="color:#8A5A00">ยังไม่ผูกสินค้า</span>'}${c.hidden ? ' · ซ่อน' : ''}</span>
+          ${top ? `<span class="note crsg">${sigDot(top.lvl)}${esc(top.t)}${sg.length > 1 ? ` <span class="muted">+${sg.length - 1}</span>` : ''}</span>` : ''}</span>
+        <span class="num"><b>${baht(c.spend)}</b>${c.freq ? `<div class="note">Freq ${(+c.freq).toFixed(1)}</div>` : ''}</span>
+        <span class="num">${live ? '<span class="note">ไลฟ์</span>' : `${fmt(c.lpv)}<div class="note">${c.lpv ? bahtS(c.spend / c.lpv) + '/คน' : ''}</div>`}</span>
+        <span class="num">${live ? '–' : `<b>${fmt(c.pur)}</b> · ${baht(c.pval)}<div class="note">ROAS ${xx(adx(c.pval, c.spend))}</div>`}</span>
+        <span class="num">${live ? '–' : `<b>${fmt(c.utm_n)}</b> · ${baht(c.utm_v)}<div class="note">ROAS ${xx(adx(c.utm_v, c.spend))}</div>`}</span>
+        <span class="num">${live ? '–' : c.pur ? `<b>${baht(c.spend / c.pur)}</b>` : '<span class="note">ยังไม่มี</span>'}${!live && c.utm_n ? `<div class="note">UTM ${baht(c.spend / c.utm_n)}</div>` : ''}</span></button>`; }).join('') || '<div class="empty">ไม่มีแคมเปญ</div>'}</section>`;
+}
+const adsShort = n => String(n || '').replace(/\s*\|\s*\d{1,2}\s*-\s*\d{1,2}\s*[A-Z]{3}\s*\d{2}/i, '').replace(/^(CB_|RO \| )/, '').trim().slice(0, 40);
+const adsStat = s => !s ? '' : s === 'ACTIVE' ? '<span class="pill p-ok">กำลังยิง</span> ' : /PAUSED/.test(s) ? '<span class="pill p-idle">หยุด</span> ' : `<span class="pill p-idle">${esc(s.toLowerCase())}</span> `;
+const adsScopeTxt = c => c.scope_type === 'all' ? 'ทั้งร้าน' : (c.scope_values || []).length > 1 ? `${c.scope_values[0]} +${c.scope_values.length - 1}` : (c.scope_values || [])[0] || '';
+
+// กราฟแท่งรายวัน · hi = ช่วงที่ยิง Ads · base = เส้นประยอดปกติก่อนยิง · dots = ออเดอร์ (แกนขวา)
+function adsChart(D, o){
+  if (!D.length) return '<div class="empty">ไม่มีข้อมูล</div>';
+  const W = Math.max(D.length * 28 + 56, Math.min(820, (window.innerWidth || 800) - 80)), H = 190, pt = 12, pb = 24, pl = 46, pr = o.dots ? 30 : 10, mx = Math.max(1, o.base || 0, ...D.map(x => +x.v)) * 1.1;
+  const mxd = o.dots ? Math.max(1, ...D.flatMap(x => o.dots.map(k => +x[k] || 0))) * 1.15 : 1;
+  const slot = (W - pl - pr) / D.length, bw = Math.min(22, slot * .7), x = i => pl + i * slot + (slot - bw) / 2, y = v => pt + (H - pt - pb) * (1 - v / mx), yd = v => pt + (H - pt - pb) * (1 - v / mxd);
+  const short = v => v >= 1e6 ? (v / 1e6).toFixed(1) + 'M' : v >= 1e3 ? Math.round(v / 1e3) + 'k' : Math.round(v), every = Math.ceil(D.length / Math.max(1, Math.floor((W - pl) / 52)));
+  const DC = ['var(--ink,#16161D)', 'var(--brand,#FF7A3D)'];
+  return `<div class="lvch-w"><svg width="${W}" height="${H}" role="img" aria-label="${esc(o.label)}">
+    ${[0, .5, 1].map(f => `<line x1="${pl}" x2="${W - pr}" y1="${y(mx / 1.1 * f)}" y2="${y(mx / 1.1 * f)}" stroke="var(--line2)"/><text x="${pl - 6}" y="${y(mx / 1.1 * f) + 4}" text-anchor="end" class="lvch-t">${short(mx / 1.1 * f)}</text>`).join('')}
+    ${D.map((p, i) => `<rect x="${x(i)}" y="${y(+p.v)}" width="${bw}" height="${Math.max(1, H - pb - y(+p.v))}" rx="2" fill="${p.hi ? 'var(--accent)' : '#C9C8D2'}"><title>${esc(shortDate(p.d))} · ${o.fmt(p.v)}${p.tip ? '\n' + p.tip : ''}</title></rect>`).join('')}
+    ${o.base ? `<line x1="${pl}" x2="${W - pr}" y1="${y(o.base)}" y2="${y(o.base)}" stroke="var(--ink,#16161D)" stroke-dasharray="4 3"/><text x="${W - pr - 2}" y="${y(o.base) - 4}" text-anchor="end" class="lvch-t">ปกติ ${o.fmt(o.base)}/วัน</text>` : ''}
+    ${o.dots ? o.dots.map((k, j) => `<polyline points="${D.map((p, i) => `${x(i) + bw / 2},${yd(+p[k] || 0)}`).join(' ')}" fill="none" stroke="${DC[j]}" stroke-width="1.5" ${j ? 'stroke-dasharray="3 2"' : ''}/>${D.map((p, i) => `<circle cx="${x(i) + bw / 2}" cy="${yd(+p[k] || 0)}" r="3" fill="${DC[j]}"/>`).join('')}`).join('') : ''}
+    ${o.dots ? `<text x="${W - pr + 6}" y="${pt + 8}" class="lvch-t">${Math.round(mxd / 1.15)}</text><text x="${W - pr + 6}" y="${H - pb}" class="lvch-t">0</text>` : ''}
+    ${D.map((p, i) => i % every ? '' : `<text x="${x(i) + bw / 2}" y="${H - 7}" text-anchor="middle" class="lvch-t">${esc(shortDate(p.d).replace(/ \d+$/, ''))}</text>`).join('')}
+  </svg></div>`;
+}
+function adsFunnel(c){
+  const st = [['คนเห็น', c.reach || c.imp, c.reach ? 'Reach' : 'การแสดงผล'], ['คลิกลิงก์', c.clk], ['เข้าเว็บจริง', c.lpv], ['ใส่ตะกร้า', c.atc], ['เริ่ม Checkout', c.ic], ['ซื้อ (Meta)', c.pur]];
+  let worst = -1, wr = 1; for (let i = 2; i < st.length; i++) { const r = st[i - 1][1] ? st[i][1] / st[i - 1][1] : 1; if (st[i - 1][1] >= 5 && r < wr) { wr = r; worst = i; } }
+  const top = Math.max(1, +st[0][1] || 1);
+  return `<div class="crfun">${st.map(([l, v, sub], i) => { const r = i && st[i - 1][1] ? v / st[i - 1][1] : null;
+    return `<div class="crfr${i === worst ? ' bad' : ''}"><span>${esc(l)}${sub ? ` <span class="note">${esc(sub)}</span>` : ''}</span>
+      <span class="crfb"><i style="width:${Math.max(1.5, Math.sqrt((+v || 0) / top) * 100).toFixed(1)}%"></i></span>
+      <span class="num"><b>${fmt(v)}</b></span><span class="num note">${r != null ? pc(r) : ''}</span><span class="num note">${v ? bahtS(c.spend / v) : ''}</span></div>`; }).join('')}
+    <div class="crfr hd"><span></span><span></span><span></span><span class="num">ต่อจากขั้นก่อน</span><span class="num">ต้นทุน/คน</span></div></div>
+    ${worst > 0 ? `<p class="note" style="margin:6px 0 0">หลุดมากสุดช่วง <b>${esc(st[worst - 1][0])} → ${esc(st[worst][0])}</b> (ไปต่อแค่ ${pc(wr)})${worst === 3 ? ' · คนเข้าเว็บแต่ไม่สนใจสินค้า → เช็กกลุ่มเป้าหมาย / สินค้าในโฆษณาตรงกับหน้าเว็บไหม' : worst >= 4 ? ' · ปัญหาที่หน้าเว็บ (ค่าส่ง / ราคา / วิธีจ่าย)' : ' · คลิกแล้วหลุดก่อนถึงเว็บ → เช็กความเร็วเว็บ'}</p>` : ''}`;
+}
+function openAdsCampaign(id){
+  const d = ads.data, c = d.campaigns.find(x => x.id === id); if (!c) return;
+  const all = d.campaigns.filter(x => ads.hid || !x.hidden), live = adsKind(c) === 'live', sg = adsSignals(c, all), L = adsLift(c), ov = adsOverlap(c, all), ovs = ov.reduce((s, k) => s + +k.spend, 0);
+  const s = c.scope, rlo = adx(c.utm_v, c.spend), rhi = adx(c.pval, c.spend);
+  openModal(c.name, '', null); $('m-save').hidden = true; $('modal').querySelector('.box2').classList.add('wide');
+  $('m-body').innerHTML = `<div class="note">${adsStat(c.status)}ยิง ${esc(thDate(c.d1))}${c.d2 !== c.d1 ? ' – ' + esc(thDate(c.d2)) : ''}${c.end ? ` · กำหนดจบ ${esc(shortDate(c.end))}` : ''}${c.budget ? ` · งบตั้งไว้ ${baht(c.budget)}` : ''} · Campaign ID ${esc(c.id)}</div>
+    <div class="kpis sm"><div class="card"><div class="lbl">งบที่ใช้</div><div class="kpi">${baht(c.spend)}</div><div class="delta">${c.clk ? `CPC ${bahtS(c.spend / c.clk)}` : ''}</div></div>
+      <div class="card"><div class="lbl">ROAS (Meta)</div><div class="kpi">${live ? '–' : xx(rhi)}</div><div class="delta">${fmt(c.pur)} ออเดอร์ · ${baht(c.pval)}</div></div>
+      <div class="card"><div class="lbl">ROAS (UTM เว็บ)</div><div class="kpi">${live ? '–' : xx(rlo)}</div><div class="delta">${fmt(c.utm_n)} ออเดอร์ · ${baht(c.utm_v)}${c.assist ? ` · ช่วยปิดอีก ${fmt(c.assist)}` : ''}</div></div>
+      <div class="card"><div class="lbl">ต้นทุนต่อออเดอร์</div><div class="kpi">${!live && c.pur ? baht(c.spend / c.pur) : '–'}</div><div class="delta">${!live && c.utm_n ? `UTM ${baht(c.spend / c.utm_n)}` : 'ตามที่ Meta นับ'}</div></div></div>
+    ${live ? '' : `<p class="note" style="margin:0">ผลจริงของแคมเปญนี้อยู่ระหว่าง <b>ROAS ${xx(rlo)} – ${xx(rhi)}</b> (UTM ขั้นต่ำ ↔ Meta ขั้นสูง)${c.pur < 3 ? ' · <b style="color:#8A5A00">ออเดอร์ยังน้อย ตัวเลขยังแกว่งได้มาก</b>' : ''}</p>`}
+    ${sg.length ? `<div class="crsigs">${sg.map(x => `<div>${sigDot(x.lvl)}<b>${esc(x.t)}</b> <span class="note">${esc(x.d)}</span></div>`).join('')}</div>` : ''}
+    ${live ? `<p class="note">ดูยอดขายของรอบ Live วันที่ยิงได้ที่ <a href="#/live">หน้า Live</a></p>` : `<h4 class="rnh">Funnel · รั่วที่ขั้นไหน</h4>${adsFunnel(c)}`}
+    <h4 class="rnh">ยอดขายสินค้าที่โปรโมต · ทุกช่องทาง (ก่อน vs หลังยิง)</h4>
+    ${s ? `<div class="kpis sm">
+        <div class="card"><div class="lbl">ก่อนยิง (${s.bdays} วัน)</div><div class="kpi">${L.bo.toFixed(1)}</div><div class="delta">ออเดอร์/วัน · ${baht(L.bv)}/วัน</div></div>
+        <div class="card"><div class="lbl">ระหว่างยิง (${s.days} วัน)</div><div class="kpi">${L.no.toFixed(1)}</div><div class="delta">ออเดอร์/วัน · ${baht(L.nv)}/วัน</div></div>
+        <div class="card"><div class="lbl">เปลี่ยนไป</div><div class="kpi" style="color:${L.lo == null ? 'inherit' : L.lo >= 0 ? 'var(--good)' : 'var(--bad)'}">${L.lo == null ? '–' : (L.lo >= 0 ? '+' : '') + Math.round(L.lo * 100) + '%'}</div><div class="delta">ยอดเงิน/วัน ${L.lv == null ? '–' : (L.lv >= 0 ? '+' : '') + Math.round(L.lv * 100) + '%'}</div></div>
+        <div class="card"><div class="lbl">Blended ROAS</div><div class="kpi">${xx(adx(s.v, ovs))}</div><div class="delta">${baht(s.v)} ÷ งบ ${baht(ovs)}${ov.length > 1 ? ` (${ov.length} แคมเปญ)` : ''}</div></div></div>
+      ${adsChart((s.daily || []).filter(x => x.d >= addDays(c.d1, -s.bdays)).map(x => ({ d: x.d, v: x.v, hi: x.d >= c.d1, tip: `${x.n} ออเดอร์` })), { label: 'ยอดขายรายวัน', fmt: baht, base: L.bv })}
+      <p class="note" style="margin:0">${fmt(s.n)} ออเดอร์ · ${fmt(s.units)} ชิ้น ระหว่างยิง · ${Object.entries(s.by_ch || {}).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${esc(k)} ${baht(v)}`).join(' · ')} · ภาพรวมเท่านั้น รวมคนที่ไม่ได้มาจาก Ads${ov.length > 1 ? ` · งบรวมแคมเปญที่โปรโมตสินค้าชุดเดียวกัน: ${ov.map(k => esc(adsShort(k.name))).join(', ')}` : ''}</p>`
+      : `<div class="empty" style="text-align:left">ยังไม่ได้ผูกว่าแคมเปญนี้โปรโมตสินค้าอะไร${(c.suggest || []).length ? ` · ลูกค้าจาก Ads ซื้อ <b>${esc(c.suggest[0])}</b>` : ''}${d.can_edit ? ' · กด "ผูกสินค้า" ด้านล่าง' : ''}</div>`}
+    <h4 class="rnh">งบ & ออเดอร์จาก Ads รายวัน</h4>
+    <div class="lvch-leg"><span><i style="background:var(--accent)"></i>งบ</span><span><i style="background:var(--ink,#16161D)"></i>ออเดอร์ Meta</span><span><i style="background:var(--brand,#FF7A3D)"></i>ออเดอร์ UTM</span></div>
+    ${adsChart((c.daily || []).map(x => ({ d: x.d, v: x.spend, hi: true, pur: x.pur, utm: x.utm_n, tip: `Meta ${x.pur} ออเดอร์ · UTM ${x.utm_n} · เข้าเว็บ ${x.lpv}` })), { label: 'งบรายวัน', fmt: baht, dots: ['pur', 'utm'] })}
+    ${(c.adsets || []).length ? `<h4 class="rnh">แยกตาม Ad set</h4><div class="crset"><div class="crsr hd"><span>Ad set</span><span class="num">งบ</span><span class="num">เข้าเว็บ</span><span class="num">ตะกร้า</span><span class="num">Meta</span><span class="num">UTM</span><span class="num">CPA</span></div>
+      ${c.adsets.map(a => `<div class="crsr"><span style="min-width:0"><b>${esc(String(a.name || '').startsWith(c.name) ? (String(a.name).slice(c.name.length).trim() || 'ชุดหลัก') : a.name)}</b>${a.freq ? `<span class="note">Freq ${(+a.freq).toFixed(1)}${a.freq7 ? ` · 7 วัน ${(+a.freq7).toFixed(1)}` : ''}</span>` : ''}</span><span class="num">${baht(a.spend)}</span><span class="num">${fmt(a.lpv)}</span><span class="num">${fmt(a.atc)}</span>
+        <span class="num"><b>${fmt(a.pur)}</b><div class="note">${baht(a.pval)}</div></span><span class="num">${fmt(a.utm_n)}<div class="note">${baht(a.utm_v)}</div></span><span class="num"><b>${a.pur ? baht(a.spend / a.pur) : '–'}</b></span></div>`).join('')}</div>` : ''}
+    ${c.note ? `<p class="note">📝 ${esc(c.note)}</p>` : ''}
+    ${d.can_edit ? `<div class="bka"><button class="btn btn-sm btn-p" type="button" id="cr-scope">ผูกสินค้า / ตั้งค่า</button></div>` : ''}`;
+  if ($('cr-scope')) $('cr-scope').onclick = () => adsScopeEdit(c);
+}
+function adsScopeEdit(c){
+  const d = ads.data, CL = (d.colls || []).map(x => ({ c: x[0], g: x[1] })), G = [...new Set(CL.map(x => x.g).filter(g => g && g !== '-'))].sort();
+  const sel = new Set(c.scope_values || []), sug = c.suggest || [];
+  openModal(`ผูกสินค้า · ${adsShort(c.name)}`, `<div class="fgrid">
+      <div class="field"><label class="lbl" for="as-t">แคมเปญนี้โปรโมต</label><select class="sel" id="as-t">${[['none', 'ยังไม่ระบุ'], ['collection', 'Collection'], ['group', 'Group'], ['all', 'ทั้งร้าน (แบรนด์)']].map(([k, l]) => `<option value="${k}" ${k === c.scope_type ? 'selected' : ''}>${l}</option>`).join('')}</select></div>
+      <div class="field"><label class="lbl" for="as-b">เทียบกับยอดก่อนยิงกี่วัน</label><input class="inp" id="as-b" type="number" min="3" max="60" value="${esc(c.baseline_days || 7)}"></div>
+      <div class="field wide" id="as-w"><div class="lbl">เลือก <span class="note" id="as-n"></span></div>
+        ${sug.length ? `<div class="aschips">${sug.slice(0, 4).map(x => `<button type="button" class="btn btn-sm" data-sug="${esc(x)}">+ ${esc(x)}</button>`).join('')}<span class="note">แนะนำจากสินค้าที่ลูกค้าจาก Ads ซื้อ</span></div>` : ''}
+        <input class="inp" id="as-q" placeholder="ค้นหา" aria-label="ค้นหา" style="margin:6px 0">
+        <div class="aslist" id="as-l"></div></div>
+      <div class="field wide"><label class="lbl" for="as-note">หมายเหตุ</label><input class="inp" id="as-note" value="${esc(c.note || '')}" placeholder="เช่น ยิงคู่กับโพสต์เปิดตัว"></div>
+      <label class="field wide" style="flex-direction:row;gap:8px;align-items:center"><input type="checkbox" id="as-h" ${c.hidden ? 'checked' : ''}> ซ่อนแคมเปญนี้จากรายงาน (เช่น แคมเปญทดสอบ)</label></div>`,
+    async () => { await API.adsCampaignSave({ id: c.id, scope_type: $('as-t').value, scope_values: [...sel], baseline_days: $('as-b').value, note: $('as-note').value, hidden: $('as-h').checked });
+      setTimeout(() => loadAds(true), 0); });
+  const list = () => { const t = $('as-t').value, q = $('as-q').value.trim().toLowerCase(); $('as-w').hidden = t === 'none' || t === 'all';
+    const opts = t === 'group' ? G.map(g => [g, '']) : CL.filter(x => x.g !== 'OEM').sort((a, b) => (sug.includes(b.c) - sug.includes(a.c)) || a.c.localeCompare(b.c)).map(x => [x.c, x.g]);
+    $('as-l').innerHTML = opts.filter(([k]) => !q || k.toLowerCase().includes(q) || sel.has(k)).slice(0, 80).map(([k, g]) => `<label class="asopt"><input type="checkbox" data-v="${esc(k)}" ${sel.has(k) ? 'checked' : ''}> <span>${esc(k)}${g ? ` <span class="note">${esc(g)}</span>` : ''}</span></label>`).join('') || '<div class="note">ไม่พบ</div>';
+    $('as-n').textContent = sel.size ? `เลือกแล้ว ${sel.size}` : ''; };
+  $('as-t').onchange = () => { sel.clear(); list(); }; $('as-q').oninput = list;
+  $('as-l').onchange = e => { const v = e.target.dataset.v; if (v != null) { e.target.checked ? sel.add(v) : sel.delete(v); $('as-n').textContent = sel.size ? `เลือกแล้ว ${sel.size}` : ''; } };
+  $('m-body').querySelectorAll('[data-sug]').forEach(b => b.onclick = () => { if ($('as-t').value !== 'collection') { $('as-t').value = 'collection'; sel.clear(); } sel.add(b.dataset.sug); list(); });
+  list();
+}
+// อัปโหลดไฟล์จาก Ads Manager (.csv / .xlsx) · ต้องมี Breakdown ตามวัน + คอลัมน์ Campaign ID / Ad set ID
+function parseCsvText(t){
+  const out = []; let row = [], f = '', q = false;
+  for (let i = 0; i < t.length; i++) { const ch = t[i];
+    if (q) { if (ch === '"') { if (t[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += ch; }
+    else if (ch === '"') q = true; else if (ch === ',') { row.push(f); f = ''; } else if (ch === '\n' || ch === '\r') { if (ch === '\r' && t[i + 1] === '\n') i++; row.push(f); out.push(row); row = []; f = ''; } else f += ch; }
+  if (f || row.length) { row.push(f); out.push(row); }
+  return out.filter(r => r.some(x => String(x).trim()));
+}
+const ADCOL = [   // [คีย์, คำที่ใช้หาหัวคอลัมน์ (อังกฤษ/ไทย), คำที่ต้องไม่มี]
+  ['day', /^(day|date|วัน|วันที่|reporting starts|การรายงานเริ่มต้น)$/i], ['campaign_id', /^(campaign id|รหัสแคมเปญ|id แคมเปญ)$/i], ['campaign_name', /^(campaign name|ชื่อแคมเปญ)$/i],
+  ['adset_id', /^(ad set id|รหัสชุดโฆษณา|id ชุดโฆษณา)$/i], ['adset_name', /^(ad set name|ชื่อชุดโฆษณา)$/i], ['spend', /^(amount spent|จำนวนเงินที่ใช้จ่าย|ยอดใช้จ่าย)/i],
+  ['impressions', /^(impressions|การแสดงผล)$/i], ['reach', /^(reach|การเข้าถึง)$/i], ['clicks', /^(link clicks|การคลิกลิงก์|คลิกลิงก์)$/i],
+  ['lpv', /^(landing page views|website landing page views|การดูหน้า ?landing ?page|การดูแลนดิ้งเพจ)/i], ['atc', /^(adds to cart|website adds to cart|การเพิ่มลงในตะกร้า|เพิ่มลงในตะกร้า)/i],
+  ['ic', /^(checkouts initiated|website checkouts initiated|การเริ่มต้นชำระเงิน|การเริ่มชำระเงิน)/i], ['purchases', /^(purchases|website purchases|การซื้อ|การซื้อบนเว็บไซต์)$/i],
+  ['purchase_value', /^(purchases conversion value|website purchases conversion value|มูลค่า ?conversion ?ของการซื้อ|มูลค่าการซื้อ)/i]];
+function parseAdsRows(R){
+  const hi = R.findIndex(r => r.some(x => /campaign id|รหัสแคมเปญ|id แคมเปญ/i.test(String(x || '').trim()))); if (hi < 0) throw new Error('ไม่พบคอลัมน์ Campaign ID · ใน Ads Manager กดคอลัมน์ › กำหนดเอง › เพิ่ม "Campaign ID" และ "Ad set ID"');
+  const H = R[hi].map(x => String(x || '').trim().replace(/\s*\(.*\)$/, '')), idx = {};
+  for (const [k, re] of ADCOL) { const i = H.findIndex(h => re.test(h) && !/cost per|ต้นทุนต่อ|unique/i.test(h)); if (i >= 0) idx[k] = i; }
+  const miss = ['day', 'spend'].filter(k => idx[k] == null); if (miss.length) throw new Error(`ไฟล์ไม่มีคอลัมน์ ${miss.map(k => k === 'day' ? 'วัน (Breakdown › ตามเวลา › วัน)' : 'จำนวนเงินที่ใช้จ่าย').join(', ')}`);
+  const num = v => typeof v === 'number' ? v : (n => isNaN(n) ? 0 : n)(+String(v ?? '').replace(/[^0-9.\-]/g, ''));
+  const day = v => { if (typeof v === 'number') return new Date(Date.UTC(1899, 11, 30) + v * 864e5).toISOString().slice(0, 10);
+    const s = String(v || '').trim(), m = s.match(/^(\d{4})-(\d{2})-(\d{2})/) || s.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})/);
+    return !m ? '' : m[1].length === 4 ? `${m[1]}-${m[2]}-${m[3]}` : `${m[3]}-${String(m[2]).padStart(2, '0')}-${String(m[1]).padStart(2, '0')}`; };
+  const g = (r, k) => idx[k] == null ? null : r[idx[k]];
+  return R.slice(hi + 1).map(r => ({ day: day(g(r, 'day')), campaign_id: String(g(r, 'campaign_id') ?? '').trim(), campaign_name: g(r, 'campaign_name'), adset_id: String(g(r, 'adset_id') ?? '').trim(), adset_name: g(r, 'adset_name'),
+      spend: num(g(r, 'spend')), impressions: num(g(r, 'impressions')), reach: num(g(r, 'reach')), clicks: num(g(r, 'clicks')), lpv: num(g(r, 'lpv')), atc: num(g(r, 'atc')),
+      ic: num(g(r, 'ic')), purchases: num(g(r, 'purchases')), purchase_value: num(g(r, 'purchase_value')) }))
+    .filter(x => x.day && /^\d{6,}$/.test(x.campaign_id) && x.spend > 0);
+}
+async function adsUpload(f){
+  let rows; try { const S = /\.xlsx$/i.test(f.name) ? Object.values(await xlsxSheets(await f.arrayBuffer()))[0] : parseCsvText(await f.text()); rows = parseAdsRows(S); }
+  catch(e){ toast('อ่านไฟล์ไม่ได้: ' + (e.message || e)); return; }
+  if (!rows.length) { toast('ไม่พบแถวที่มีงบในไฟล์'); return; }
+  const ds = rows.map(r => r.day).sort(), cs = new Set(rows.map(r => r.campaign_id)), noAs = rows.some(r => !r.adset_id);
+  openModal('อัปโหลดข้อมูล Ads Manager', `<div class="note">${esc(f.name)}</div>
+    <div class="kpis sm"><div class="card"><div class="lbl">ช่วงวันที่</div><div class="kpi" style="font-size:16px">${esc(shortDate(ds[0]))} – ${esc(shortDate(ds[ds.length - 1]))}</div></div>
+      <div class="card"><div class="lbl">แคมเปญ</div><div class="kpi">${fmt(cs.size)}</div></div><div class="card"><div class="lbl">แถว</div><div class="kpi">${fmt(rows.length)}</div></div>
+      <div class="card"><div class="lbl">งบรวม</div><div class="kpi">${baht(rows.reduce((s, r) => s + r.spend, 0))}</div></div></div>
+    ${noAs ? '<div class="warnbox">ไฟล์ไม่มี Ad set ID · จะบันทึกเป็นระดับแคมเปญ (ดูแยก Ad set ไม่ได้)</div>' : ''}
+    <p class="note" style="margin:0">ข้อมูลวันเดียวกันของ Ad set เดียวกันจะถูกแทนที่ด้วยไฟล์นี้ · ใช้แทนการดึงอัตโนมัติได้ หรือใช้เติมข้อมูลย้อนหลัง</p>`,
+    async () => { const r = await API.adsImport({ rows }); setTimeout(() => { toast(`บันทึก ${fmt(r.rows)} แถวแล้ว`); loadAds(true); }, 0); });
+  $('m-save').textContent = 'บันทึก';
+}
+function adsToCost(){
+  const r = adsRange(), m0 = r.to.slice(0, 7);
+  openModal('ส่งงบ Ads เข้าต้นทุน Marketing', `<div class="field"><label class="lbl" for="ac-m">เดือน</label><input class="inp" type="month" id="ac-m" value="${esc(m0)}" max="${today.slice(0, 7)}"></div>
+    <p class="note">ระบบรวมงบ Meta Ads ของเดือนนั้นทั้งหมด แล้วลงเป็นค่า Marketing ของสินค้าที่แต่ละแคมเปญผูกไว้ (แคมเปญที่ยังไม่ผูก = ทั้งร้าน) · หน้า "คืนทุน & โปรโมชัน" จะเฉลี่ยเข้าต้นทุนสินค้าให้อัตโนมัติ</p>
+    <div class="warnbox">ถ้าเคยกรอก "Meta Ads" ของเดือนนั้นเองในหน้าคืนทุนแล้ว ให้ลบรายการเดิมก่อน ไม่งั้นจะนับซ้ำ · กดซ้ำได้ ระบบแทนที่ของเดิมที่สร้างอัตโนมัติ</div>`,
+    async () => { const x = await API.adsToCost($('ac-m').value + '-01'); setTimeout(() => { toast(`ลงต้นทุน Marketing แล้ว ${baht(x.total)} (${fmt(x.rows)} รายการ)`); rec.data = null; }, 0); });
+  $('m-save').textContent = 'ส่งเข้าต้นทุน';
+}
+$('cr-days').innerHTML = lvRangeOpts().replace('<option value="30">', '<option value="7">7 วันล่าสุด</option><option value="14">14 วันล่าสุด</option><option value="30">');
+$('cr-days').onchange = e => { ads.range = e.target.value; if (ads.range === 'custom') { ads.from = ads.from || addDays(today, -29); ads.to = ads.to || today; } loadAds(); };
+$('cr-from').onchange = e => { ads.from = e.target.value; loadAds(); };
+$('cr-to').onchange = e => { ads.to = e.target.value; loadAds(); };
+$('cr-reload').onclick = () => loadAds(true);
+$('cr-up').onclick = () => $('cr-file').click();
+$('cr-file').onchange = e => { const f = e.target.files[0]; e.target.value = ''; if (f) adsUpload(f); };
+$('cr-cost').onclick = adsToCost;
+$('cr-body').onclick = e => { const a = e.target.closest('[data-ad]'); if (a) { openAdsCampaign(a.dataset.ad); return; }
+  const s = e.target.closest('#cr-sort [data-k]'); if (s) { ads.sort = s.dataset.k; renderAds(); return; }
+  const v = e.target.closest('#cr-view [data-k]'); if (v) { ads.view = v.dataset.k; if (adsHashSel()) location.hash = '#/ads'; else renderAds(); } };
+$('cr-body').onchange = e => { if (e.target.id === 'cr-hid') { ads.hid = e.target.checked; renderAds(); } };
 
 // ===== Edit (ชื่อสินค้า / Collection / รูป) =====
 let modalSave = null;
